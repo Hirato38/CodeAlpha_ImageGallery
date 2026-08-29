@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Explore beautiful moments</p>
+    </header>
+
+    <main class="gallery">
+
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1015/600/400" alt="Mountain" onclick="openLightbox(0)">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1016/600/400" alt="Forest" onclick="openLightbox(1)">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1018/600/400" alt="Nature" onclick="openLightbox(2)">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1020/600/400" alt="River" onclick="openLightbox(3)">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1024/600/400" alt="Animal" onclick="openLightbox(4)">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1025/600/400" alt="Dog" onclick="openLightbox(5)">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1035/600/400" alt="Beach" onclick="openLightbox(6)">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://picsum.photos/id/1043/600/400" alt="Landscape" onclick="openLightbox(7)">
+        </div>
+
+    </main>
+
+
+    <!-- Lightbox -->
+
+    <div id="lightbox" class="lightbox">
+
+        <button class="close" onclick="closeLightbox()">
+            &times;
+        </button>
+
+        <button class="prev" onclick="changeImage(-1)">
+            &#10094;
+        </button>
+
+        <img id="lightbox-image" src="" alt="Gallery Image">
+
+        <button class="next" onclick="changeImage(1)">
+            &#10095;
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
